@@ -1,8 +1,8 @@
 ### Crop coverages
-* [NASS Ag Atlas Maps classification](https://www.agcensus.usda.gov/Publications/2012/Online_Resources/Ag_Atlas_Maps/Crops_and_Plants/}
+* [NASS Maps](https://www.agcensus.usda.gov/Publications/2012/Online_Resources/Ag_Atlas_Maps/Crops_and_Plants/}
 * [Farm resources regions](https://www.ers.usda.gov/webdocs/publications/42298/32489_aib-760_002.pdf?v=42487)
 
 ### Existing vegetation types
-https://www.landfire.gov/geoareasmaps/2012/CONUS_EVC_c12.pdf
-https://pubs.usgs.gov/circ/1131/pdf/circ1131.pdf
-https://www.fs.fed.us/sites/default/files/fs_media/fs_document/5081-sustainability-agurb.pdf (page 43)
+* https://www.landfire.gov/geoareasmaps/2012/CONUS_EVC_c12.pdf
+* https://pubs.usgs.gov/circ/1131/pdf/circ1131.pdf
+* https://www.fs.fed.us/sites/default/files/fs_media/fs_document/5081-sustainability-agurb.pdf (page 43)

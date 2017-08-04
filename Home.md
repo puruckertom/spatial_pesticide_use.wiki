@@ -5,6 +5,11 @@
 * Farms
 * Livestock and Animals
 * Operators
+* https://water.usgs.gov/nawqa/pnsp/usage/maps/county-level/
+
+### state level data
+* metadata: https://water.usgs.gov/nawqa/pnsp/usage/maps/county-level/StateLevel/Metadata_AgPestUsebyCropGroup92to14.xml
+
 
 ### Crop coverages
 * [NASS Maps](https://www.agcensus.usda.gov/Publications/2012/Online_Resources/Ag_Atlas_Maps/Crops_and_Plants/)

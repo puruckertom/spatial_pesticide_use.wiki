@@ -1,3 +1,6 @@
+### Data sources
+* [Ag Census Data](https://www.agcensus.usda.gov/Publications/2012/Online_Resources/Ag_Census_Web_Maps/Data_download/index.php)
+
 ### Crop coverages
 * [NASS Maps](https://www.agcensus.usda.gov/Publications/2012/Online_Resources/Ag_Atlas_Maps/Crops_and_Plants/)
 * [Farm resources regions](https://www.ers.usda.gov/webdocs/publications/42298/32489_aib-760_002.pdf?v=42487)

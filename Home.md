@@ -1,5 +1,10 @@
 ### Data sources
-* [Ag Census Data](https://www.agcensus.usda.gov/Publications/2012/Online_Resources/Ag_Census_Web_Maps/Data_download/index.php)
+* [Ag Census County Level Data 2007, 2012, etc.](https://www.agcensus.usda.gov/Publications/2012/Online_Resources/Ag_Census_Web_Maps/Data_download/index.php)
+* Crops and Plants
+* Economics
+* Farms
+* Livestock and Animals
+* Operators
 
 ### Crop coverages
 * [NASS Maps](https://www.agcensus.usda.gov/Publications/2012/Online_Resources/Ag_Atlas_Maps/Crops_and_Plants/)

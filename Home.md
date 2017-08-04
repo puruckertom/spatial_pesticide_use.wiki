@@ -1,5 +1,5 @@
 ### Crop coverages
-* [NASS Ag Atlas Maps classification(https://www.agcensus.usda.gov/Publications/2012/Online_Resources/Ag_Atlas_Maps/Crops_and_Plants/}
+* [NASS Ag Atlas Maps classification](https://www.agcensus.usda.gov/Publications/2012/Online_Resources/Ag_Atlas_Maps/Crops_and_Plants/}
 * [Farm resources regions](https://www.ers.usda.gov/webdocs/publications/42298/32489_aib-760_002.pdf?v=42487)
 
 ### Existing vegetation types

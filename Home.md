@@ -5,7 +5,7 @@
 * Farms
 * Livestock and Animals
 * Operators
-* https://water.usgs.gov/nawqa/pnsp/usage/maps/county-level/
+* [USGS Annual Estimated Pesticide Use](https://water.usgs.gov/nawqa/pnsp/usage/maps/county-level/)
 
 ### state level data
 * metadata: https://water.usgs.gov/nawqa/pnsp/usage/maps/county-level/StateLevel/Metadata_AgPestUsebyCropGroup92to14.xml

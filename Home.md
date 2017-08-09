@@ -19,3 +19,8 @@
 * https://www.landfire.gov/geoareasmaps/2012/CONUS_EVC_c12.pdf
 * https://pubs.usgs.gov/circ/1131/pdf/circ1131.pdf
 * https://www.fs.fed.us/sites/default/files/fs_media/fs_document/5081-sustainability-agurb.pdf (page 43)
+
+### Critical habitat and species coverages
+
+### Other
+* https://ecos.fws.gov/ecdms4/
